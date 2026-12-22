@@ -14,3 +14,5 @@ At the heart of reinforcement learning are actions -- decisions made in response
 
 [Paper](https://arxiv.org/abs/2510.26672)
 
+[Article in Primary: Continuous physical systems unite smooth drift with abrupt actions](https://theprimary.com/ai-tech/2026-12-03/action-driven-reinforcement-learning)
+
