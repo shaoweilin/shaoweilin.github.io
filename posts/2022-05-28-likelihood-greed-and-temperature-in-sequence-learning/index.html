@@ -34,8 +34,8 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../../_static/styles/theme.css?digest=18bd87630a240e9c25be" rel="stylesheet" />
-<link href="../../_static/styles/pydata-sphinx-theme.css?digest=18bd87630a240e9c25be" rel="stylesheet" />
+  <link href="../../_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="../../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
@@ -45,10 +45,10 @@
     <link rel="stylesheet" type="text/css" href="../../_static/panels-bootstrap.min.css?v=21c0b90a" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="../../_static/scripts/fontawesome.js?digest=18bd87630a240e9c25be"></script>
+  <script defer src="../../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be" />
-<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be" />
+  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
 
     <script src="../../_static/documentation_options.js?v=187304be"></script>
     <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
@@ -119,7 +119,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -212,7 +212,7 @@
   
 
   
-    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
       <span class="fa-solid fa-outdent"></span>
     </button>
   
@@ -228,7 +228,7 @@
       
         
       
-      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
@@ -436,7 +436,7 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="../../" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-home"></i>
+        <i class="fa-solid fa-house"></i>
       </a>
     </li>
     <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">Likelihood, greed and temperature in sequence learning</span></li>
@@ -473,20 +473,14 @@
 <h2>Likelihood method in discrete time<a class="headerlink" href="#likelihood-method-in-discrete-time" title="Link to this heading">#</a></h2>
 <p>Given the (conditional) energy function <span class="math notranslate nohighlight">\(E(s'|s,w),\)</span> we consider a discrete-time Markov chain with transition probabilities</p>
 <div class="math notranslate nohighlight">
-\[
-P(s'|s, w) = \displaystyle \frac{\exp(-\beta E(s'|s,w)) }{Z(s,w)} 
-\]</div>
+\[P(s'|s, w) = \displaystyle \frac{\exp(-\beta E(s'|s,w)) }{Z(s,w)} \]</div>
 <p>where we have the <em>partition function</em></p>
 <div class="math notranslate nohighlight">
-\[
-Z(s,w) = \displaystyle \sum_{s' \in N(s)} \exp(-\beta E(s'|s,w))
-\]</div>
+\[Z(s,w) = \displaystyle \sum_{s' \in N(s)} \exp(-\beta E(s'|s,w))\]</div>
 <p>and the <em>inverse temperature</em> <span class="math notranslate nohighlight">\(\beta\)</span>.</p>
 <p>The traditional maximum likelihood method for sequence learning tells us to maximize the product</p>
 <div class="math notranslate nohighlight">
-\[
-L(w) = \prod_{t=0}^{T-1} P(\hat{s}_{t+1}|\hat{s}_t, w).
-\]</div>
+\[L(w) = \prod_{t=0}^{T-1} P(\hat{s}_{t+1}|\hat{s}_t, w).\]</div>
 <p>The negative log-likelihood is</p>
 <div class="amsmath math notranslate nohighlight">
 \[\begin{align*}
@@ -499,20 +493,14 @@ L(w) = \prod_{t=0}^{T-1} P(\hat{s}_{t+1}|\hat{s}_t, w).
 <h2>Likelihood method in continuous time<a class="headerlink" href="#likelihood-method-in-continuous-time" title="Link to this heading">#</a></h2>
 <p>To overcome the intractable partition function, we could consider a continuous-time Markov chain with off-diagonal transition rates</p>
 <div class="math notranslate nohighlight">
-\[
-\Gamma(s'|s,w) = \exp(-\beta E(s'|s,w))
-\]</div>
+\[\Gamma(s'|s,w) = \exp(-\beta E(s'|s,w))\]</div>
 <p>and diagonal transition rates</p>
 <div class="math notranslate nohighlight">
-\[ 
-\Gamma(s|s,w) = - \sum_{s'\in N(s)} \Gamma(s'|s,w) = - Z(s,w)
-\]</div>
+\[\Gamma(s|s,w) = - \sum_{s'\in N(s)} \Gamma(s'|s,w) = - Z(s,w)\]</div>
 <p>If we assume a small time interval <span class="math notranslate nohighlight">\(\delta &gt; 0\)</span> and construct a continuous time series <span class="math notranslate nohighlight">\(\hat{x}(t)\)</span> such that</p>
 <div class="math notranslate nohighlight">
-\[
-\hat{x}_{\delta t} =  \hat{s}_{\lfloor t\rfloor} ,
-\quad \text{for all }0 \leq t \leq T,
-\]</div>
+\[\hat{x}_{\delta t} =  \hat{s}_{\lfloor t\rfloor} ,
+\quad \text{for all }0 \leq t \leq T,\]</div>
 <p>then the likelihood of <span class="math notranslate nohighlight">\(\hat{x}\)</span> is</p>
 <div class="amsmath math notranslate nohighlight">
 \[\begin{align*}
@@ -536,9 +524,7 @@ Z(\hat{s}_{t},w) \exp \big(-\delta Z(\hat{s}_t,w) \big) \, \displaystyle \frac{\
 <h2>Greedy method<a class="headerlink" href="#greedy-method" title="Link to this heading">#</a></h2>
 <p>In the naive greedy method, we simply look for a weight <span class="math notranslate nohighlight">\(\hat{w}\)</span> such that the following inequalities are satisfied for all <span class="math notranslate nohighlight">\(t\in \{0, \ldots, T-1\}\)</span> and <span class="math notranslate nohighlight">\(s' \in N(\hat{s}_t), s' \neq \hat{s}_{t+1}:\)</span></p>
 <div class="math notranslate nohighlight">
-\[
-E(s'|\hat{s}_t, w) \leq E(\hat{s}_{t-1}|\hat{s}_t, w).
-\]</div>
+\[E(s'|\hat{s}_t, w) \leq E(\hat{s}_{t-1}|\hat{s}_t, w).\]</div>
 <p>If such a weight <span class="math notranslate nohighlight">\(\hat{w}\)</span> exists, then the dynamical system <span class="math notranslate nohighlight">\(D(\hat{w})\)</span> will faithfully reproduce the sequence <span class="math notranslate nohighlight">\(\{\hat{s}_t\}.\)</span> We say that <span class="math notranslate nohighlight">\(\hat{w}\)</span> is <em>faithful</em> to <span class="math notranslate nohighlight">\(\{\hat{s}_t\}\)</span>.</p>
 <p>If such a weight <span class="math notranslate nohighlight">\(\hat{w}\)</span> is not faithful to <span class="math notranslate nohighlight">\(\{\hat{s}_t\}\)</span>, then we need to fall back to the likelihood methods to find a dynamical system <span class="math notranslate nohighlight">\(D(\hat{w})\)</span> that best approximates the observed sequence.</p>
 <p>How is the greedy method related to the likelihood methods?</p>
@@ -550,14 +536,10 @@ E(s'|\hat{s}_t, w) \leq E(\hat{s}_{t-1}|\hat{s}_t, w).
 <p>If <span class="math notranslate nohighlight">\(w\)</span> is faithful the the observed sequence <span class="math notranslate nohighlight">\(\{\hat{s}_t\},\)</span> then the likelihood <span class="math notranslate nohighlight">\(L(w)\)</span> will tend to <span class="math notranslate nohighlight">\(1\)</span> as <span class="math notranslate nohighlight">\(\beta\)</span> goes to infinity. If <span class="math notranslate nohighlight">\(w\)</span> is not faithful, then <span class="math notranslate nohighlight">\(L(w)\)</span> will tend to <span class="math notranslate nohighlight">\(0.\)</span> If the region of faithful weights is non-empty, then as the maximum likelihood estimate <span class="math notranslate nohighlight">\(\hat{w}\)</span> will lie in this region for sufficiently large <span class="math notranslate nohighlight">\(\beta.\)</span></p>
 <p>The log partition function</p>
 <div class="math notranslate nohighlight">
-\[
-\log Z(s_t, w) = \log \sum_{s'\in N(s_t)}  e^{-\beta E(s'|s_t,w)}
-\]</div>
+\[\log Z(s_t, w) = \log \sum_{s'\in N(s_t)}  e^{-\beta E(s'|s_t,w)}\]</div>
 <p>tends to <span class="math notranslate nohighlight">\(-\beta E(s^*_{t+1}|s_t,w)\)</span> as <span class="math notranslate nohighlight">\(\beta\)</span> goes to infinity (assuming there is a unique minimal energy state <span class="math notranslate nohighlight">\(\hat{s}^*_{t+1}.\)</span>) Consequently, the negative log-likelihood <span class="math notranslate nohighlight">\(\ell(w)\)</span> tends to</p>
 <div class="math notranslate nohighlight">
-\[
-\beta \sum_{t=0}^{T-1} \Big( E(\hat{s}_{t+1}|\hat{s}_t, w) - E(\hat{s}^*_{t+1}|\hat{s}_t, w) \Big),
-\]</div>
+\[\beta \sum_{t=0}^{T-1} \Big( E(\hat{s}_{t+1}|\hat{s}_t, w) - E(\hat{s}^*_{t+1}|\hat{s}_t, w) \Big),\]</div>
 <p>which is <span class="math notranslate nohighlight">\(0\)</span> if <span class="math notranslate nohighlight">\(w\)</span> is faithful to the sequence but positive if <span class="math notranslate nohighlight">\(w\)</span> is not faithful.</p>
 <p>In the large <span class="math notranslate nohighlight">\(\beta\)</span> limit, we generate an optimal sequence or path by running the dynamical system described at the beginning of this post - namely, at each state <span class="math notranslate nohighlight">\(s\)</span>, we pick the next state <span class="math notranslate nohighlight">\(s'\)</span> that minimizes the energy <span class="math notranslate nohighlight">\(E(s'|s,w),\)</span> and we repeat this for <span class="math notranslate nohighlight">\(T\)</span> time steps. We say that the optimal path is generated by <em>stepwise energy minimization</em>.</p>
 </section>
@@ -567,22 +549,16 @@ E(s'|\hat{s}_t, w) \leq E(\hat{s}_{t-1}|\hat{s}_t, w).
 <p>The holding rates <span class="math notranslate nohighlight">\(Z(s_t, w)\)</span> will, however, tend to <span class="math notranslate nohighlight">\(0.\)</span> This means that the time held in state <span class="math notranslate nohighlight">\(s_t\)</span> will increase to infinity as <span class="math notranslate nohighlight">\(\beta\)</span> increases.</p>
 <p>In fact, for large <span class="math notranslate nohighlight">\(\beta,\)</span> the negative log density</p>
 <div class="math notranslate nohighlight">
-\[
--\log \left[ Z(\hat{s}_{t},w) \exp \big(-\delta Z(\hat{s}_t,w) \big) \right] = \delta Z(\hat{s}_t,w) -\log Z(\hat{s}_{t},w) 
-\]</div>
+\[-\log \left[ Z(\hat{s}_{t},w) \exp \big(-\delta Z(\hat{s}_t,w) \big) \right] = \delta Z(\hat{s}_t,w) -\log Z(\hat{s}_{t},w) \]</div>
 <p>of exponentially-distributed holding time grows like <span class="math notranslate nohighlight">\(\beta E(\hat{s}^*_{t+1}|\hat{s}_t, w),\)</span> the transition energy that is mimimal over all <span class="math notranslate nohighlight">\(\beta E(s'|\hat{s}_t, w)\)</span> for <span class="math notranslate nohighlight">\(s' \in N(\hat{s}_t).\)</span> This means that for lower minimal transition energies <span class="math notranslate nohighlight">\(E(\hat{s}^*_{t+1}|\hat{s}_t, w),\)</span> the holding time period in state <span class="math notranslate nohighlight">\(\hat{s}_t\)</span> is shorter.</p>
 <p>Consequently, the negative log-likelihood <span class="math notranslate nohighlight">\(\ell(w)\)</span> tends to</p>
 <div class="math notranslate nohighlight">
-\[
-\beta \sum_{t=0}^{T-1} E(\hat{s}_{t+1}|\hat{s}_t, w),
-\]</div>
+\[\beta \sum_{t=0}^{T-1} E(\hat{s}_{t+1}|\hat{s}_t, w),\]</div>
 <p>the sum of the transition energies. The objective here is different from that in the discrete-time model which
 subtracts the minimal transition energy from each time step.</p>
 <p>Suppose that we have a time interval of length <span class="math notranslate nohighlight">\(T\)</span> and the initial state is <span class="math notranslate nohighlight">\(s_0\)</span>. By the stochastic summation algorithm of Gillespie <span class="bibtex-citation" id="id1">[<a class="reference internal" href="#id13" title="Markus F Weber and Erwin Frey. Master equations and the theory of stochastic path integrals. Reports on Progress in Physics, 80(4):046601, 2017.">WF17</a>]</span>, the negative log density of observing a path with states <span class="math notranslate nohighlight">\(s_0, \ldots, s_n\)</span> and holding periods <span class="math notranslate nohighlight">\(\delta_0, \ldots, \delta_n\)</span> satisfying <span class="math notranslate nohighlight">\(\delta_0 + \cdots +\delta_n = T,\)</span> is given by</p>
 <div class="math notranslate nohighlight">
-\[
-\sum_{t=0}^n \delta_t Z(s_t,w) + \beta \sum_{t=0}^{n-1} E(s_{t+1}|s_t,w).
-\]</div>
+\[\sum_{t=0}^n \delta_t Z(s_t,w) + \beta \sum_{t=0}^{n-1} E(s_{t+1}|s_t,w).\]</div>
 <p>For large <span class="math notranslate nohighlight">\(\beta\)</span>, the latter summand dominates the log density, and the optimal paths are determined by <em>pathwise energy minimization</em>. This pathwise minimization is analogous to the principle of least action in classical or quantum physics.</p>
 </section>
 <section id="stepwise-vs-pathwise-minimization">
@@ -605,20 +581,16 @@ subtracts the minimal transition energy from each time step.</p>
 <p>Under pathwise minimization, there are two paths: <span class="math notranslate nohighlight">\(A \rightarrow B \rightarrow D\)</span> with energy <span class="math notranslate nohighlight">\(101\)</span>, and <span class="math notranslate nohighlight">\(A \rightarrow C \rightarrow D\)</span> with energy <span class="math notranslate nohighlight">\(3\)</span>. Therefore, the chosen path will be <span class="math notranslate nohighlight">\(A \rightarrow C \rightarrow D\)</span>.</p>
 <p>Given a natural number <span class="math notranslate nohighlight">\(n &gt; 0\)</span> and state <span class="math notranslate nohighlight">\(x,\)</span> let <span class="math notranslate nohighlight">\(\mathcal{P}(x,n)\)</span> denote the set of paths with minimum path energies among all paths of length <span class="math notranslate nohighlight">\(n\)</span> starting at state <span class="math notranslate nohighlight">\(x,\)</span> and let <span class="math notranslate nohighlight">\(\mathcal{E}(x, n)\)</span> be the minimum energy attained. Here, the length of a path is the number of edges in the path. We can recursively compute them by</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\begin{align*}
+\[\begin{split}\begin{align*}
 \mathcal{E}(x,0) &amp;= 0\\
 \mathcal{E}(x,n+1) &amp;= \min_{y \in N(x)} \left( E(y|x) + \mathcal{E}(y, n) \right)
-\end{align*}
-\end{split}\]</div>
+\end{align*}\end{split}\]</div>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\begin{align*}
+\[\begin{split}\begin{align*}
 \mathcal{P}(x,0) &amp;= \{x\}\\
 \mathcal{P}(x,n+1) &amp;= \{x \rightarrow p \mid y \in S, p \in \mathcal{P}(y, n), \\
 &amp; \qquad \mathcal{E}(x,n+1) = E(y|x)+\mathcal{E}(y,n) \}
-\end{align*}
-\end{split}\]</div>
+\end{align*}\end{split}\]</div>
 <p>for all states <span class="math notranslate nohighlight">\(x\)</span> and lengths <span class="math notranslate nohighlight">\(n,\)</span> where <span class="math notranslate nohighlight">\(x \rightarrow p\)</span> denotes the prepending of a state <span class="math notranslate nohighlight">\(x\)</span> to a path <span class="math notranslate nohighlight">\(p\)</span>.</p>
 </section>
 <section id="natural-language-processing">
@@ -645,14 +617,10 @@ subtracts the minimal transition energy from each time step.</p>
 <p>We end with an interesting connection between the continuous-time likelihood method for sequence learning and the minimum energy flow (MEF) method for training Hopfield networks efficiently <span class="bibtex-citation" id="id3">[<a class="reference internal" href="#id15" title="Christopher Hillar, Tenzin Chan, Rachel Taubman, and David Rolnick. Hidden hypergraphs, error-correcting codes, and critical learning in hopfield networks. Entropy, 23(11):1494, 2021.">HCTR21</a>]</span>.</p>
 <p>Recall that the negative log likelihood is</p>
 <div class="math notranslate nohighlight">
-\[
-\ell(w) = \displaystyle\delta\sum_{t=0}^{T-1} \sum_{s' \in N(\hat{s}_t)} e^{-\beta E(s'|\hat{s}_t,w)} +\beta \sum_{t=0}^{T-1} E(\hat{s}_{t+1}|\hat{s}_t, w).
-\]</div>
+\[\ell(w) = \displaystyle\delta\sum_{t=0}^{T-1} \sum_{s' \in N(\hat{s}_t)} e^{-\beta E(s'|\hat{s}_t,w)} +\beta \sum_{t=0}^{T-1} E(\hat{s}_{t+1}|\hat{s}_t, w).\]</div>
 <p>On the other hand, the energy flow function is</p>
 <div class="math notranslate nohighlight">
-\[
-\text{EF}(w) = \displaystyle\sum_{t=0}^{T-1} \sum_{s' \in N(\hat{s}_t)} e^{- E(s'|\hat{s}_t,w)},
-\]</div>
+\[\text{EF}(w) = \displaystyle\sum_{t=0}^{T-1} \sum_{s' \in N(\hat{s}_t)} e^{- E(s'|\hat{s}_t,w)},\]</div>
 <p>which is proportional to the limit of <span class="math notranslate nohighlight">\(\ell(w)\)</span> at <span class="math notranslate nohighlight">\(\beta =1\)</span> as <span class="math notranslate nohighlight">\(\delta\)</span> tends to infinity.</p>
 <p>This limit makes sense because energy flow is used in the paper for training Hopfield networks with attractor dynamics. The observed data <span class="math notranslate nohighlight">\(\{\hat{s}_t\}\)</span> is not actually a sequence, but a list of attractors. Each  attractor may be thought of as a one-state sequence with infinite holding time <span class="math notranslate nohighlight">\(\delta\)</span>.</p>
 <p>The negative log likelihood <span class="math notranslate nohighlight">\(\ell(w)\)</span> provides a family of objective functions with hyperparameters <span class="math notranslate nohighlight">\(\delta\)</span> and <span class="math notranslate nohighlight">\(\beta\)</span> that could be used in sequence learning.</p>
@@ -739,7 +707,7 @@ subtracts the minimal transition energy from each time step.</p>
             
             
               
-                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
@@ -787,8 +755,8 @@ subtracts the minimal transition energy from each time step.</p>
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../../_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be"></script>
-<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be"></script>
+  <script defer src="../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -821,7 +789,7 @@ subtracts the minimal transition energy from each time step.</p>
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.23.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.25.0.
 </p></div>
       
     </div>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://shaoweilin.github.io</id>
   <title>Types from Spikes</title>
-  <updated>2026-11-01T20:56:47.616877+00:00</updated>
+  <updated>2026-12-23T00:22:39.932043+00:00</updated>
   <link href="https://shaoweilin.github.io"/>
   <link href="https://shaoweilin.github.io/blog/atom.xml" rel="self"/>
   <generator uri="https://ablog.readthedocs.io/" version="0.11.13">ABlog</generator>
@@ -257,7 +257,7 @@ relative information and their transforms.</summary>
     <id>https://shaoweilin.github.io/posts/2021-06-05-spiking-neural-networks/</id>
     <title>Spiking neural networks</title>
     <updated>2021-06-05T00:00:00+00:00</updated>
-    <content type="html">&lt;p class="ablog-post-excerpt"&gt;&lt;p&gt;In this post, we study a class of spiking network models based on continuous-time &lt;a class="reference internal" href="#2020-10-14-path-integrals-and-continuous-time-markov-chains/#what-is-a-continuous-time-markov-chain"&gt;&lt;span class="xref myst"&gt;Markov&lt;/span&gt;&lt;/a&gt; chains with &lt;a class="reference internal" href="#2021-03-22-relative-inference-with-mutable-processes/#what-is-a-mutable-process"&gt;&lt;span class="xref myst"&gt;mutable&lt;/span&gt;&lt;/a&gt;  variables.&lt;/p&gt;
+    <content type="html">&lt;p class="ablog-post-excerpt"&gt;&lt;p&gt;In this post, we study a class of spiking network models based on continuous-time &lt;a class="reference external" href="2020-10-14-path-integrals-and-continuous-time-markov-chains/#what-is-a-continuous-time-markov-chain"&gt;&lt;span class="xref myst"&gt;Markov&lt;/span&gt;&lt;/a&gt; chains with &lt;a class="reference external" href="2021-03-22-relative-inference-with-mutable-processes/#what-is-a-mutable-process"&gt;&lt;span class="xref myst"&gt;mutable&lt;/span&gt;&lt;/a&gt;  variables.&lt;/p&gt;
 &lt;/p&gt;
 </content>
     <link href="https://shaoweilin.github.io/posts/2021-06-05-spiking-neural-networks/"/>
@@ -268,7 +268,7 @@ relative information and their transforms.</summary>
     <id>https://shaoweilin.github.io/posts/2021-06-01-convergence-of-biased-stochastic-approximation/</id>
     <title>Convergence of biased stochastic approximation</title>
     <updated>2021-06-01T00:00:00+00:00</updated>
-    <content type="html">&lt;p class="ablog-post-excerpt"&gt;&lt;p&gt;Using techniques from &lt;a class="reference internal" href="#2020-12-01-biased-stochastic-approximation/"&gt;&lt;span class="xref myst"&gt;biased&lt;/span&gt;&lt;/a&gt; stochastic approximation &lt;span class="bibtex-citation" id="id1"&gt;[&lt;a class="reference internal" href="../posts/2021-06-05-spiking-neural-networks/#id51" title="Belhal Karimi, Blazej Miasojedow, Eric Moulines, and Hoi-To Wai. Non-asymptotic analysis of biased stochastic approximation scheme. In Conference on Learning Theory, 1944–1974. PMLR, 2019."&gt;KMMW19&lt;/a&gt;]&lt;/span&gt;, we prove under some regularity conditions the convergence of the online learning algorithm proposed &lt;a class="reference internal" href="#2021-03-23-biased-stochastic-approximation-with-mutable-processes/"&gt;&lt;span class="xref myst"&gt;previously&lt;/span&gt;&lt;/a&gt; for mutable Markov processes.&lt;/p&gt;
+    <content type="html">&lt;p class="ablog-post-excerpt"&gt;&lt;p&gt;Using techniques from &lt;a class="reference external" href="2020-12-01-biased-stochastic-approximation/"&gt;&lt;span class="xref myst"&gt;biased&lt;/span&gt;&lt;/a&gt; stochastic approximation &lt;span class="bibtex-citation" id="id1"&gt;[&lt;a class="reference internal" href="../posts/2021-06-05-spiking-neural-networks/#id51" title="Belhal Karimi, Blazej Miasojedow, Eric Moulines, and Hoi-To Wai. Non-asymptotic analysis of biased stochastic approximation scheme. In Conference on Learning Theory, 1944–1974. PMLR, 2019."&gt;KMMW19&lt;/a&gt;]&lt;/span&gt;, we prove under some regularity conditions the convergence of the online learning algorithm proposed &lt;a class="reference external" href="2021-03-23-biased-stochastic-approximation-with-mutable-processes/"&gt;&lt;span class="xref myst"&gt;previously&lt;/span&gt;&lt;/a&gt; for mutable Markov processes.&lt;/p&gt;
 &lt;/p&gt;
 </content>
     <link href="https://shaoweilin.github.io/posts/2021-06-01-convergence-of-biased-stochastic-approximation/"/>
@@ -301,7 +301,7 @@ relative information and their transforms.</summary>
     <id>https://shaoweilin.github.io/posts/2021-03-23-biased-stochastic-approximation-with-mutable-processes/</id>
     <title>Biased stochastic approximation with mutable processes</title>
     <updated>2021-03-23T00:00:00+00:00</updated>
-    <content type="html">&lt;p class="ablog-post-excerpt"&gt;&lt;p&gt;The goal of this post is to derive a general online learning recipe for training a &lt;a class="reference internal" href="#2021-03-22-relative-inference-with-mutable-processes/#what-is-a-mutable-process"&gt;&lt;span class="xref myst"&gt;mutable&lt;/span&gt;&lt;/a&gt; process &lt;span class="math notranslate nohighlight"&gt;\(\{Z_t,X_t\}\)&lt;/span&gt; to learn the true distribution &lt;span class="math notranslate nohighlight"&gt;\(Q_*(X)\)&lt;/span&gt; of a partially-observed Markov process &lt;span class="math notranslate nohighlight"&gt;\(\{X_t\}\)&lt;/span&gt;. The recipe returns a generative distribution &lt;span class="math notranslate nohighlight"&gt;\(P(Z,X)\)&lt;/span&gt; whose marginal &lt;span class="math notranslate nohighlight"&gt;\(P(X)\)&lt;/span&gt; approximates &lt;span class="math notranslate nohighlight"&gt;\(Q_*(X).\)&lt;/span&gt;&lt;/p&gt;
+    <content type="html">&lt;p class="ablog-post-excerpt"&gt;&lt;p&gt;The goal of this post is to derive a general online learning recipe for training a &lt;a class="reference external" href="2021-03-22-relative-inference-with-mutable-processes/#what-is-a-mutable-process"&gt;&lt;span class="xref myst"&gt;mutable&lt;/span&gt;&lt;/a&gt; process &lt;span class="math notranslate nohighlight"&gt;\(\{Z_t,X_t\}\)&lt;/span&gt; to learn the true distribution &lt;span class="math notranslate nohighlight"&gt;\(Q_*(X)\)&lt;/span&gt; of a partially-observed Markov process &lt;span class="math notranslate nohighlight"&gt;\(\{X_t\}\)&lt;/span&gt;. The recipe returns a generative distribution &lt;span class="math notranslate nohighlight"&gt;\(P(Z,X)\)&lt;/span&gt; whose marginal &lt;span class="math notranslate nohighlight"&gt;\(P(X)\)&lt;/span&gt; approximates &lt;span class="math notranslate nohighlight"&gt;\(Q_*(X).\)&lt;/span&gt;&lt;/p&gt;
 &lt;/p&gt;
 </content>
     <link href="https://shaoweilin.github.io/posts/2021-03-23-biased-stochastic-approximation-with-mutable-processes/"/>
@@ -312,7 +312,7 @@ relative information and their transforms.</summary>
     <id>https://shaoweilin.github.io/posts/2021-03-22-relative-inference-with-mutable-processes/</id>
     <title>Relative inference with mutable processes</title>
     <updated>2021-03-22T00:00:00+00:00</updated>
-    <content type="html">&lt;p class="ablog-post-excerpt"&gt;&lt;p&gt;We introduce a information-theoretic objective, which is a form of relative information between a discriminative model and a generative model, for learning processes using models with &lt;a class="reference internal" href="#2020-10-23-machine-learning-with-relative-information/#why-should-we-consider-mutable-variables-rather-than-latent-variables"&gt;&lt;span class="xref myst"&gt;mutable&lt;/span&gt;&lt;/a&gt; variables. This technique is known as &lt;a class="reference internal" href="#2020-10-23-machine-learning-with-relative-information/#why-do-we-need-a-better-name-for-variational-inference"&gt;&lt;span class="xref myst"&gt;relative inference&lt;/span&gt;&lt;/a&gt; (also called approximate inference, variational inference or variational Bayes). Such a technique is useful, for instance, for learning processes that contain latent variables.&lt;/p&gt;
+    <content type="html">&lt;p class="ablog-post-excerpt"&gt;&lt;p&gt;We introduce a information-theoretic objective, which is a form of relative information between a discriminative model and a generative model, for learning processes using models with &lt;a class="reference external" href="2020-10-23-machine-learning-with-relative-information/#why-should-we-consider-mutable-variables-rather-than-latent-variables"&gt;&lt;span class="xref myst"&gt;mutable&lt;/span&gt;&lt;/a&gt; variables. This technique is known as &lt;a class="reference external" href="2020-10-23-machine-learning-with-relative-information/#why-do-we-need-a-better-name-for-variational-inference"&gt;&lt;span class="xref myst"&gt;relative inference&lt;/span&gt;&lt;/a&gt; (also called approximate inference, variational inference or variational Bayes). Such a technique is useful, for instance, for learning processes that contain latent variables.&lt;/p&gt;
 &lt;/p&gt;
 </content>
     <link href="https://shaoweilin.github.io/posts/2021-03-22-relative-inference-with-mutable-processes/"/>
@@ -323,7 +323,7 @@ relative information and their transforms.</summary>
     <id>https://shaoweilin.github.io/posts/2021-03-21-process-learning-with-relative-information/</id>
     <title>Process learning with relative information</title>
     <updated>2021-03-21T00:00:00+00:00</updated>
-    <content type="html">&lt;p class="ablog-post-excerpt"&gt;&lt;p&gt;Over the next few posts, we will derive a distributed learning algorithm for spiking neural networks with &lt;a class="reference internal" href="#2020-10-23-machine-learning-with-relative-information/#why-should-we-consider-mutable-variables-rather-than-latent-variables"&gt;&lt;span class="xref myst"&gt;mutable&lt;/span&gt;&lt;/a&gt; variables that minimizes some natural notion of relative information and provably converges over time. We will model these spiking neural networks with stochastic processes: both discrete-time and continuous-time processes, with or without mutable variables.&lt;/p&gt;
+    <content type="html">&lt;p class="ablog-post-excerpt"&gt;&lt;p&gt;Over the next few posts, we will derive a distributed learning algorithm for spiking neural networks with &lt;a class="reference external" href="2020-10-23-machine-learning-with-relative-information/#why-should-we-consider-mutable-variables-rather-than-latent-variables"&gt;&lt;span class="xref myst"&gt;mutable&lt;/span&gt;&lt;/a&gt; variables that minimizes some natural notion of relative information and provably converges over time. We will model these spiking neural networks with stochastic processes: both discrete-time and continuous-time processes, with or without mutable variables.&lt;/p&gt;
 &lt;/p&gt;
 </content>
     <link href="https://shaoweilin.github.io/posts/2021-03-21-process-learning-with-relative-information/"/>
